@@ -1,0 +1,389 @@
+/* ========== Page Mon Profil ========== */
+.profile-page .container {
+  padding-top: 32px;
+}
+
+.profile-page h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text, #1f2937);
+  margin-bottom: 24px;
+}
+
+.profile-page .card {
+  margin-bottom: 24px;
+}
+
+.profile-page .card h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text, #1f2937);
+}
+
+.profile-page .card p {
+  color: var(--text-secondary, #6b7280);
+  margin-bottom: 12px;
+  font-size: 0.9375rem;
+}
+
+.profile-page .card p:last-child {
+  margin-bottom: 0;
+}
+
+.profile-page .card strong {
+  color: var(--text, #1f2937);
+}
+
+.profile-page img[alt="Profil"] {
+  border-radius: var(--radius-lg, 16px);
+  box-shadow: var(--shadow, 0 4px 6px rgba(0,0,0,0.07));
+}
+
+.profile-page input[type="file"] {
+  margin-top: 12px;
+  font-size: 0.875rem;
+}
+
+.profile-page .btn-primary {
+  margin-top: 8px;
+}
+
+.profile-page .form-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.profile-page .form-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text, #1f2937);
+  margin: 24px 0 16px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Section Complétez votre profil */
+.profile-completion-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+}
+
+.profile-completion-card h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.profile-completion-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-completion-header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.completion-percentage {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.completion-text {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 12px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: white;
+  border-radius: 6px;
+  transition: width 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.missing-fields {
+  margin-top: 8px;
+}
+
+.missing-fields-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.missing-fields-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.missing-fields-list li {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.85);
+  padding-left: 20px;
+  position: relative;
+}
+
+.missing-fields-list li::before {
+  content: "○";
+  position: absolute;
+  left: 0;
+  font-size: 0.75rem;
+}
+
+.profile-complete-message {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.complete-icon {
+  font-size: 1.5rem;
+}
+
+.profile-complete-message p {
+  margin: 0;
+  font-weight: 600;
+  color: white;
+}
+
+/* Sections Complétez votre profil - toutes sur la même page */
+.completion-section {
+  margin-bottom: 24px;
+}
+
+.completion-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 8px;
+  line-height: 1.3;
+}
+
+.completion-section-subtitle {
+  font-size: 0.9375rem;
+  color: #6b7280;
+  margin: 0 0 20px;
+  line-height: 1.4;
+}
+
+.completion-bio-input {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 0;
+}
+
+.completion-bio-input::placeholder {
+  color: #9ca3af;
+}
+
+.completion-tags-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.completion-tag {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #374151;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+.completion-tag:hover {
+  border-color: #d1d5db;
+  background: #f9fafb;
+}
+
+.completion-tag.selected {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+.completion-category {
+  margin-bottom: 24px;
+}
+
+.completion-category-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 12px;
+}
+
+.completion-selected-count {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 8px 0 0;
+  font-style: italic;
+}
+
+.completion-binary-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.completion-binary-option {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  text-align: left;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 1rem;
+  color: #111;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.completion-binary-option:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.completion-binary-option.selected {
+  background: #fdf2f8;
+  border-color: #ec4899;
+  color: #111;
+}
+
+.completion-dress-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.completion-dress-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 20px;
+  text-align: left;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 1rem;
+  color: #111;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.completion-dress-option.highlight {
+  color: #be185d;
+}
+
+.completion-dress-option.selected {
+  border-color: #ec4899;
+  background: #fdf2f8;
+  color: #be185d;
+}
+
+.completion-dress-option.highlight.selected {
+  color: #be185d;
+}
+
+.completion-dress-check {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ec4899;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.completion-save-btn {
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: none;
+  background: #ec4899;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.completion-save-btn:hover:not(:disabled) {
+  background: #db2777;
+}
+
+.completion-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .profile-page .container {
+    padding-top: 20px;
+  }
+
+  .profile-page h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  .completion-percentage {
+    font-size: 2rem;
+  }
+
+  .completion-text {
+    font-size: 0.9375rem;
+  }
+
+  .profile-completion-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .completion-section-title {
+    font-size: 1.25rem;
+  }
+
+  .completion-tag {
+    font-size: 0.8125rem;
+    padding: 8px 14px;
+  }
+}
